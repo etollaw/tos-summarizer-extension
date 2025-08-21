@@ -1,0 +1,1 @@
+// Optional: Content script placeholder

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>ToS Summary</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  
+<body>
+  <div class="container">
+    <h1>📝 ToS Summary</h1>
+    <label for="summaryType">Summary Style:</label>
+    <select id="summaryType">
+      <option value="super layman">Super Layman</option>
+      <option value="simplified">Simplified</option>
+      <option value="detailed">Detailed</option>
+    </select>
+    <button id="summarize">Summarize Current Page</button>
+    <div id="loading" class="hidden">⏳ Summarizing...</div>
+    <div id="summary" class="summary-box hidden"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

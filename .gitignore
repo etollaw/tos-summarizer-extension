@@ -1,0 +1,6 @@
+.env
+config.local.json
+*.zip
+node_modules/
+*.log
+.DS_Store
